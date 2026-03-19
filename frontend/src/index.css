@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@custom-variant light (&:where(.light, .light *));
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+  }
+
+  /* Custom Premium Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-800/50 light:bg-zinc-300 rounded-full hover:bg-zinc-700/80 light:hover:bg-zinc-400 transition-colors;
+  }
+
+  /* Hide scrollbar for Chrome, Safari and Opera in certain containers */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+
+  body {
+    @apply bg-zinc-950 text-zinc-100 font-sans antialiased transition-colors duration-300;
+    @apply light:bg-white light:text-zinc-900;
+  }
+}
+
+@layer components {
+  /* Global contrast improvements for light mode */
+  .light h1, .light h2, .light h3, .light h4, .light h5, .light h6, .light label {
+    @apply text-zinc-950 font-bold transition-colors duration-300;
+  }
+
+  .light p, .light span:not(.text-indigo-400), .light li {
+    @apply text-zinc-800 transition-colors duration-300;
+  }
+
+  .theme-card {
+    @apply bg-zinc-900 border border-zinc-800 shadow-xl transition-all duration-300;
+    @apply light:bg-zinc-50 light:border-zinc-200;
+  }
+  
+  .theme-input {
+    @apply bg-zinc-950 border border-zinc-800 text-zinc-100 focus:ring-2 focus:ring-indigo-500/50 outline-none transition-all duration-300;
+    @apply light:bg-white light:border-zinc-200 light:text-zinc-900;
+  }
+
+  .theme-text-muted {
+    @apply text-zinc-400 light:text-zinc-700 transition-colors duration-300;
+  }
+
+  .theme-text-heading {
+    @apply text-zinc-100 light:text-black transition-colors duration-300 font-bold;
+  }
+}
+
+.light body {
+  @apply bg-white text-zinc-900;
+}
+
+/* 
+   Global Utility Overrides for Light Mode 
+   This ensures that dark-themed utilities automatically adapt to light mode 
+   without needing to add 'light:' prefixes to every single element in 50+ files.
+*/
+.light {
+  /* BACKGROUND OVERRIDES - Pure White for ALL zinc backgrounds to satisfy the "white mode" requirement */
+  .bg-zinc-950, .bg-zinc-900, .bg-zinc-800, .bg-zinc-700, .bg-zinc-600, 
+  .bg-zinc-500, .bg-zinc-400, .bg-zinc-300, .bg-zinc-200, .bg-zinc-100, .bg-zinc-50 { 
+    background-color: theme('colors.white') !important; 
+  }
+  
+  .bg-zinc-900\/50, .bg-zinc-950\/50, .bg-zinc-800\/50, .bg-zinc-50\/50 { 
+    background-color: rgba(255, 255, 255, 0.5) !important; 
+  }
+
+  /* TEXT OVERRIDES */
+  .text-zinc-100 { color: theme('colors.zinc.950') !important; }
+  .text-zinc-200 { color: theme('colors.zinc.900') !important; }
+  .text-zinc-300 { color: theme('colors.zinc.800') !important; }
+  .text-zinc-400 { color: theme('colors.zinc.700') !important; }
+  .text-zinc-500 { color: theme('colors.zinc.600') !important; }
+  
+  /* BORDER OVERRIDES */
+  .border-zinc-800, .border-zinc-900, .border-zinc-700, .border-zinc-200 { 
+    border-color: theme('colors.zinc.200') !important; 
+  }
+  
+  .border-zinc-800\/50, .border-zinc-900\/50 { 
+    border-color: rgba(228, 228, 231, 1.0) !important; /* Made solid for light mode */
+  }
+
+  /* INPUT & FORM OVERRIDES */
+  textarea, input {
+    background-color: theme('colors.white') !important;
+    color: theme('colors.zinc.900') !important;
+    border-color: theme('colors.zinc.200') !important;
+  }
+}
+
+/* Custom transitions for cards and buttons when switching themes */
+.group, .Link, .NavLink, button, input, textarea, div, section, aside, header, footer {
+  @apply transition-colors duration-300;
+}
+
