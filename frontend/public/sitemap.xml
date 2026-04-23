@@ -1,39 +1,184 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://quickdevtoolshub.com/</loc>
-    <lastmod>2026-03-18</lastmod>
-    <changefreq>daily</changefreq>
+    <loc>https://quickdevtools.store/</loc>
     <priority>1.0</priority>
+    <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://quickdevtoolshub.com/json-formatter-online</loc>
-    <lastmod>2026-03-18</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://quickdevtools.store/contact</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://quickdevtoolshub.com/password-generator</loc>
-    <lastmod>2026-03-18</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://quickdevtools.store/resume-ats-checker</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://quickdevtoolshub.com/uuid-generator</loc>
-    <lastmod>2026-03-18</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://quickdevtools.store/cv-analyzer</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://quickdevtoolshub.com/base64-encode-decode</loc>
-    <lastmod>2026-03-18</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://quickdevtools.store/cover-letter-generator</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://quickdevtoolshub.com/text-cleaner</loc>
-    <lastmod>2026-03-18</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://quickdevtools.store/job-matcher</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/linkedin-bio-generator</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/text-diff</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/json-formatter</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/password-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/uuid-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/base64-converter</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/text-cleaner</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/url-encoder</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/css-converter</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/ai-prompt-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/html-to-jsx</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/markdown-to-html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/jwt-decoder</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/sha256-hasher</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/color-contrast</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/json-to-yaml</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/bcrypt-tool</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/entity-tool</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/qr-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/unix-converter</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/sql-formatter</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/random-json</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/keyword-density</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/meta-tag-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/regex-tester</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/css-gradient-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/glassmorphism-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/sitemap-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/robots-txt-generator</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/about</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/privacy</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/terms</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/documentation</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/guides</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/guides/ats-optimization</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/guides/secure-data-handling</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/guides/json-best-practices</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/guides/seo</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://quickdevtools.store/glossary</loc>
+    <priority>0.9</priority>
   </url>
 </urlset>

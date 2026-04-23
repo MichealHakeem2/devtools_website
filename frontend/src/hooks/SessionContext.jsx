@@ -12,13 +12,14 @@ export function SessionProvider({ children }) {
       const cached = localStorage.getItem("guest_session_cache");
       if (cached) setGuest(JSON.parse(cached));
 
-      const res = await fetch("/api/guest/me");
+      const API_URL = import.meta.env.VITE_API_URL || "";
+      const res = await fetch(`${API_URL}/api/guest/me`);
       if (res.ok) {
         const data = await res.json();
         setGuest(data);
         localStorage.setItem("guest_session_cache", JSON.stringify(data));
       }
-    } catch (err) {
+    } catch {
       console.warn("Backend session unavailable. Running in offline/local guest mode.");
       // Use functional updater to avoid dependency on 'guest'
       setGuest(prev => prev || { ip: "LOCAL_USER", lastToolUsed: localStorage.getItem("last_tool_local") || "Home" });
@@ -34,12 +35,13 @@ export function SessionProvider({ children }) {
 
     // 2. Report to backend if possible
     try {
-      await fetch("/api/guest/activity", {
+      const API_URL = import.meta.env.VITE_API_URL || "";
+      await fetch(`${API_URL}/api/guest/activity`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ toolName }),
       });
-    } catch (err) {
+    } catch {
       // Silently fail if backend is down
     }
   }, []);
@@ -55,4 +57,5 @@ export function SessionProvider({ children }) {
   );
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useSession = () => useContext(SessionContext);

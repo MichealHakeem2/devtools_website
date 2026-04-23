@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quickdevtoolshub.com/sitemap.xml
+Sitemap: https://quickdevtools.store/sitemap.xml
